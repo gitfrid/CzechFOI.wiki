@@ -10,7 +10,7 @@ Original Czech FOI-Data - fredom of information request - download from:
 <br>
 
 
-## Days until D since VXD1
+## Days until Death since VXD1
 
 Since VXD1 is not randomly distributed, but follows the i-scheme, the result is a pattern that is also not random.
 The representation is therefore hardly useful for determining deviations from randomness.

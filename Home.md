@@ -4,6 +4,6 @@ Welcome to the CzechFOI wiki!
 
 <br>
 <br>
-<img src="https://github.com/gitfrid/CzechFOI/blob/main/3D%20Plot%20Results/Terra%20Days%20after%20VXD1.png" width="600" height="auto">
+<img src="https://github.com/gitfrid/CzechFOI/blob/main/3D%20Plot%20Results/Terra%20Days%20after%20VXD1.png" width="800" height="auto">
 <br>
 <br>

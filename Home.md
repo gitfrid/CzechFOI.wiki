@@ -2,10 +2,12 @@ Welcome to the CzechFOI wiki!
 
 ## 3D Representation of the Czech FOI RAW-Data
 
+Original Czech FOI-Data - fredom of information request - download from:
+<br>https://github.com/PalackyUniversity/uzis-data-analysis/blob/main/data/Vesely_106_202403141131.tar.xz
 <br>
 <img src="https://github.com/gitfrid/CzechFOI/blob/d6f3f69411efe25966cac1ad29dc1f34a268b596/3D%20Plot%20Results/Terra%203D%20Plot.png" width="600" height="auto">
 <br>
-Original Czech FOI-Data - fredom of information request - download from:
+
 
 ## Days after VXD1
 

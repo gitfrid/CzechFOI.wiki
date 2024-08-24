@@ -1,5 +1,12 @@
 Welcome to the CzechFOI wiki!
 
+## 3D Representation of the Czech FOI RAW-Data
+
+<br>
+<img src="https://github.com/gitfrid/CzechFOI/blob/d6f3f69411efe25966cac1ad29dc1f34a268b596/3D%20Plot%20Results/Terra%203D%20Plot.png" width="600" height="auto">
+<br>
+Original Czech FOI-Data - fredom of information request - download from:
+
 ## Days after VXD1
 
 Since VXD1 is not randomly distributed, but follows the i-scheme, the result is a pattern that is also not random.
